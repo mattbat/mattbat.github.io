@@ -20,12 +20,9 @@ author: Matt Batchelder
 ###############################################
 
 navbar-links:
-  About Me: "aboutme"
-  My Cookbook: "cookbook"
-  Resources:
-    - Beautiful Jekyll: "https://beautifuljekyll.com"
-    - Learn markdown: "https://www.markdowntutorial.com/"
-  
+  Home: "/"
+  Cookbook: "cookbook"
+
 
 ################
 # --- Logo --- #
@@ -51,8 +48,6 @@ round-avatar: true
 # Uncomment the links you want to show and add your information to each one.
 social-network-links:
   #email: "someone@example.com"
-  rss: true  # remove this line if you don't want to show an RSS link at the bottom
-  facebook: matthbat
   github: mattbat
   #twitter: daattali
   #patreon: DeanAttali
