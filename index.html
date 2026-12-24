@@ -8,7 +8,7 @@ permalink: /
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Matt Batchelder</title>
-  <meta name="description" content="Free apps by Matt Batchelder for family, team and anyone who finds them useful: next5, Cookbook, LMNT Calculator, Sausage Calculator and Photo Planner.">
+  <meta name="description" content="Free apps by Matt Batchelder for family, team and anyone who finds them useful: next5, Cookbook, LMNT Calculator, Sausage Calculator, Photo Planner and Fig Tracker.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f5f2" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#121316" media="(prefers-color-scheme: dark)">
@@ -18,7 +18,7 @@ permalink: /
   <meta property="og:image" content="https://mattbat.com/assets/img/projects/share.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Phone screenshots of next5, Cookbook, LMNT Calculator, Sausage Calculator and Photo Planner">
+  <meta property="og:image:alt" content="Phone screenshots of next5, Cookbook, LMNT Calculator, Sausage Calculator, Photo Planner and Fig Tracker">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://mattbat.com/">
@@ -37,6 +37,7 @@ permalink: /
       --lmnt: #4f46e5;
       --sausage: #8f2a18;
       --photo: #a3560a;
+      --fig: #6b305f;
       --radius: 18px;
     }
     @media (prefers-color-scheme: dark) {
@@ -53,6 +54,7 @@ permalink: /
         --lmnt: #8b93f8;
         --sausage: #f08e74;
         --photo: #f0b458;
+        --fig: #d695c9;
       }
     }
 
@@ -128,6 +130,7 @@ permalink: /
     .card.lmnt { --accent: var(--lmnt); }
     .card.sausage { --accent: var(--sausage); }
     .card.photo { --accent: var(--photo); }
+    .card.fig { --accent: var(--fig); }
 
     .visual {
       position: relative;
@@ -157,6 +160,7 @@ permalink: /
     .lmnt { --panel: radial-gradient(120% 90% at 50% 0%, #4a47b8 0%, #12121f 72%); }
     .sausage { --panel: radial-gradient(120% 90% at 50% 0%, #c0502f 0%, #1d1411 72%); }
     .photo { --panel: radial-gradient(120% 90% at 50% 0%, #e8a33d 0%, #1f1d1b 72%); }
+    .fig { --panel: radial-gradient(120% 90% at 50% 0%, #7a3e6b 0%, #1c111a 72%); }
 
     .body {
       display: flex;
@@ -317,6 +321,27 @@ permalink: /
             <li>Free</li>
           </ul>
           <span class="cta">Open Photo Planner</span>
+        </div>
+      </a>
+
+      <a class="card fig" href="/fig-tracker/">
+        <div class="visual">
+          <picture>
+            <img src="/assets/img/projects/fig-tracker-harvest.webp" width="1170" height="2532" alt="Garden Walk screen showing today's 24-fig basket, weather, and one-tap harvest buttons for Celeste, Desert King and Chicago Hardy">
+          </picture>
+        </div>
+        <div class="body">
+          <div class="title">
+            <img src="/assets/img/projects/fig-tracker-icon.png" width="40" height="40" alt="">
+            <h2>Fig Tracker</h2>
+          </div>
+          <p>Log daily fig harvests on your garden walk. Track tree history and cuttings, explore harvest charts with weather, and share illustrated harvest cards.</p>
+          <ul class="tags">
+            <li>Phone app</li>
+            <li>Works offline</li>
+            <li>Free</li>
+          </ul>
+          <span class="cta">Open Fig Tracker</span>
         </div>
       </a>
     </section>
